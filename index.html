@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>zBurGan — студия цифровых продуктов: ИИ, софт, веб, дизайн</title>
+<meta name="description" content="zBurGan собирает продукт целиком: модели и ассистенты, серверные сервисы, веб-платформы и дизайн интерфейсов. Один подрядчик вместо четырёх.">
+<meta name="theme-color" content="#06070E">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="zBurGan — студия цифровых продуктов">
+<meta property="og:description" content="ИИ, софт, веб и дизайн в одном процессе: от модели до последнего пикселя.">
+<meta property="og:image" content="assets/og.png">
+<link rel="icon" href="assets/icon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="fonts/unbounded-300-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="head" data-head>
+  <div class="shell head__inner">
+    <a class="brand" href="#main" aria-label="zBurGan, на главную">
+      <img class="brand__img" src="assets/logo-lockup.png" alt="zBurGan" width="644" height="120">
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основное меню">
+      <a class="nav__link is-active" href="#main">главная</a>
+      <a class="nav__link" href="#works">наши работы</a>
+      <a class="nav__link" href="#contacts">контакты</a>
+      <a class="btn btn--solid btn--sm nav__cta" href="#contacts">Обсудить проект</a>
+    </nav>
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+      <span class="burger__bar"></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── главная ───────────────────────────────────────────── -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="shell hero__grid">
+      <div class="hero__copy">
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__line"><span>Продукт целиком:</span></span>
+          <span class="hero__line"><span>от модели до</span></span>
+          <span class="hero__line"><span>последнего пикселя.</span></span>
+        </h1>
+        <p class="hero__lead">
+          Студия zBurGan собирает продукт в один процесс: модели, серверную часть,
+          веб и дизайн. Один подрядчик вместо четырёх&nbsp;— и ни одного смысла,
+          потерянного между этапами.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#works">Смотреть работы</a>
+          <a class="btn btn--ghost" href="#contacts">Написать нам</a>
+        </div>
+      </div>
+
+      <div class="hero__figure">
+        <img class="hero__mark" src="assets/logo-mark.png" alt="" width="306" height="356" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── что мы делаем ─────────────────────────────────────── -->
+  <section class="craft" aria-labelledby="craft-title">
+    <div class="shell">
+      <div class="head-grid">
+        <h2 class="h2" id="craft-title">Что мы делаем</h2>
+        <p class="head-grid__lead">
+          Четыре направления, которые обычно отдают разным подрядчикам. У нас они
+          идут одним маршрутом: дизайн знает про ограничения модели, а код
+          появляется не после макета, а вместе с ним.
+        </p>
+      </div>
+
+      <ul class="craft__list">
+        <li class="craft__row">
+          <span class="craft__tag">AI</span>
+          <h3 class="craft__name">Модели и ассистенты</h3>
+          <p class="craft__text">
+            Дообучение моделей, поиск по внутренним документам, ассистенты в
+            поддержке и продажах. Качество считаем на данных заказчика и
+            запускаем тогда, когда каждый ответ можно проверить.
+          </p>
+        </li>
+        <li class="craft__row">
+          <span class="craft__tag">Software</span>
+          <h3 class="craft__name">Сервисы и интеграции</h3>
+          <p class="craft__text">
+            Серверная часть, очереди, связки с CRM, оплатами и учётными системами.
+            Python и TypeScript, автотесты и схема развёртывания — чтобы продукт
+            не держался на одном человеке.
+          </p>
+        </li>
+        <li class="craft__row">
+          <span class="craft__tag">Web</span>
+          <h3 class="craft__name">Сайты и платформы</h3>
+          <p class="craft__text">
+            Лендинги, личные кабинеты, админки и маркетплейсы. Следим за
+            скоростью, доступностью и индексацией: быстрый сайт — не отдельная
+            задача, а часть той же работы.
+          </p>
+        </li>
+        <li class="craft__row">
+          <span class="craft__tag">Design</span>
+          <h3 class="craft__name">Бренд и интерфейсы</h3>
+          <p class="craft__text">
+            Айдентика, дизайн-система, прототипы и вёрстка. Отдаём компоненты, с
+            которыми разработка работает без догадок: состояния, ошибки, пустые
+            экраны.
+          </p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── наши работы ───────────────────────────────────────── -->
+  <section class="works" id="works" aria-labelledby="works-title">
+    <div class="shell">
+      <div class="head-grid">
+        <h2 class="h2" id="works-title">Наши работы</h2>
+      </div>
+
+      <div class="works__grid">
+
+        <article class="work work--1">
+          <figure class="work__art">
+            <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <g stroke="#8FA0D6" stroke-opacity=".4" stroke-width="1.2">
+                <rect x="86" y="152" width="150" height="188" rx="3" fill="#0B0E1B" transform="rotate(-6 161 246)"/>
+                <rect x="104" y="140" width="150" height="188" rx="3" fill="#0B0E1B" transform="rotate(-2 179 234)"/>
+                <rect x="122" y="128" width="150" height="188" rx="3" fill="#0B0E1B"/>
+              </g>
+              <g stroke="#E9ECF7" stroke-opacity=".26" stroke-width="1.6" stroke-linecap="round">
+                <path d="M142 164h96M142 184h68M142 204h88M142 224h52M142 244h78"/>
+              </g>
+              <path d="M276 204H352" stroke="#39C6FF" stroke-opacity=".55" stroke-dasharray="3 7" stroke-width="1.2"/>
+              <circle cx="276" cy="204" r="4" fill="#39C6FF"/>
+              <path d="M470 96 574 156 574 276 470 336 366 276 366 156Z" fill="none" stroke="#39C6FF" stroke-opacity=".5" stroke-width="1.2"/>
+              <path d="M470 216 470 96M470 216 574 156M470 216 574 276M470 216 470 336M470 216 366 276M470 216 366 156"
+                    fill="none" stroke="#39C6FF" stroke-opacity=".18" stroke-width="1"/>
+              <g fill="#080B16" stroke="#39C6FF" stroke-opacity=".85" stroke-width="1.2">
+                <circle cx="470" cy="96" r="4.5"/><circle cx="574" cy="156" r="4.5"/>
+                <circle cx="574" cy="276" r="4.5"/><circle cx="470" cy="336" r="4.5"/>
+                <circle cx="366" cy="276" r="4.5"/><circle cx="366" cy="156" r="4.5"/>
+              </g>
+              <circle cx="470" cy="216" r="17" fill="none" stroke="#39C6FF" stroke-opacity=".45"/>
+              <circle cx="470" cy="216" r="7" fill="#39C6FF"/>
+            </svg>
+          </figure>
+          <div class="work__body">
+            <h3 class="work__name">Молния</h3>
+            <p class="work__text">
+              Помощник юриста: находит нужную формулировку в 12 тысячах договоров,
+              показывает страницу и абзац и всегда оставляет ссылку на источник.
+            </p>
+            <p class="work__meta"><span>AI</span><span>2025</span></p>
+          </div>
+        </article>
+
+        <article class="work work--2">
+          <figure class="work__art">
+            <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <!-- кварталы -->
+              <g stroke="#8FA0D6" stroke-opacity=".13" stroke-width="9" stroke-linecap="round">
+                <path d="M28 96 190 258M300 24 430 154M470 330 636 164M120 196 54 262M560 268 560 396"/>
+              </g>
+              <g stroke="#8FA0D6" stroke-opacity=".1" stroke-width="1.2" fill="none">
+                <path d="M250 44h128v96H250zM420 236h132v88H420z"/>
+              </g>
+              <!-- маршрут -->
+              <path d="M96 316H236V210H404V120H560" fill="none"
+                    stroke="#7B5CFF" stroke-opacity=".14" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M96 316H236V210H404V120H560" fill="none"
+                    stroke="#7B5CFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M560 120H636" fill="none" stroke="#7B5CFF" stroke-opacity=".5"
+                    stroke-width="3" stroke-linecap="round" stroke-dasharray="4 10"/>
+              <!-- остановки -->
+              <g fill="#090C18" stroke="#7B5CFF" stroke-width="2.6">
+                <circle cx="236" cy="316" r="5"/><circle cx="236" cy="210" r="5"/><circle cx="404" cy="210" r="5"/>
+              </g>
+              <!-- старт -->
+              <circle cx="96" cy="316" r="9" fill="none" stroke="#7B5CFF" stroke-width="2.4"/>
+              <circle cx="96" cy="316" r="3.4" fill="#7B5CFF"/>
+              <!-- финиш -->
+              <circle cx="560" cy="120" r="19" fill="none" stroke="#7B5CFF" stroke-opacity=".4" stroke-width="1.4"/>
+              <circle cx="560" cy="120" r="9" fill="none" stroke="#7B5CFF" stroke-width="2.4"/>
+              <circle cx="560" cy="120" r="3.6" fill="#7B5CFF"/>
+              <!-- посылки -->
+              <g fill="none" stroke="#8FA0D6" stroke-opacity=".4" stroke-width="1.2">
+                <rect x="150" y="282" width="26" height="26" rx="2" transform="rotate(-6 163 295)"/>
+                <rect x="304" y="252" width="26" height="26" rx="2" transform="rotate(8 317 265)"/>
+                <rect x="440" y="86" width="26" height="26" rx="2" transform="rotate(-4 453 99)"/>
+              </g>
+              <path d="M64 358h512" stroke="#E9ECF7" stroke-opacity=".13" stroke-width="1"/>
+              <g fill="#E9ECF7" fill-opacity=".22">
+                <rect x="64" y="370" width="96" height="2"/><rect x="184" y="370" width="52" height="2"/>
+                <rect x="260" y="370" width="120" height="2"/><rect x="404" y="370" width="76" height="2"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="work__body">
+            <h3 class="work__name">Развоз</h3>
+            <p class="work__text">
+              Платформа для логистики: диспетчеры перестали собирать рейсы
+              вручную, водители видят смену в телефоне, выгрузка в учётную систему
+              больше не занимает вечер.
+            </p>
+            <p class="work__meta"><span>Software</span><span>2025</span></p>
+          </div>
+        </article>
+
+        <article class="work work--3">
+          <figure class="work__art">
+            <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <!-- каталог товаров -->
+              <g stroke="#8FA0D6" stroke-opacity=".34" stroke-width="1.2" fill="#0B0E1B">
+                <rect x="112" y="88" width="124" height="100" rx="3"/>
+                <rect x="260" y="88" width="124" height="100" rx="3"/>
+                <rect x="408" y="88" width="124" height="100" rx="3"/>
+                <rect x="112" y="212" width="124" height="100" rx="3"/>
+                <rect x="408" y="212" width="124" height="100" rx="3"/>
+              </g>
+              <g fill="none" stroke="#8FA0D6" stroke-opacity=".28" stroke-width="1">
+                <rect x="128" y="104" width="34" height="34"/>
+                <rect x="276" y="104" width="34" height="34"/>
+                <rect x="424" y="104" width="34" height="34"/>
+                <rect x="128" y="228" width="34" height="34"/>
+                <rect x="424" y="228" width="34" height="34"/>
+              </g>
+              <g stroke="#E9ECF7" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round">
+                <path d="M174 112h44M174 132h28M322 112h44M322 132h28M470 112h44M470 132h28
+                         M174 236h44M174 256h28M470 236h44M470 256h28"/>
+              </g>
+              <g stroke="#E9ECF7" stroke-opacity=".16" stroke-width="1.6" stroke-linecap="round">
+                <path d="M128 162h92M128 178h58M276 162h92M276 178h58M424 162h92M424 178h58
+                         M128 286h92M128 302h58M424 286h92M424 302h58"/>
+              </g>
+              <!-- выбранная позиция -->
+              <rect x="260" y="212" width="124" height="100" rx="3" fill="#16203A" fill-opacity=".55"
+                    stroke="#EA46F5" stroke-width="1.6"/>
+              <rect x="276" y="228" width="34" height="34" fill="none" stroke="#EA46F5" stroke-opacity=".8" stroke-width="1.2"/>
+              <g stroke="#EA46F5" stroke-opacity=".9" stroke-width="1.6" stroke-linecap="round">
+                <path d="M276 286h44M276 302h28"/>
+              </g>
+              <g stroke="#EA46F5" stroke-width="1.6" stroke-linecap="round">
+                <path d="M250 202v-14h14M394 202v-14h-14M250 322v14h14M394 322v14h-14"/>
+              </g>
+              <circle cx="370" cy="226" r="4" fill="#EA46F5"/>
+              <!-- полоса поиска -->
+              <rect x="112" y="44" width="300" height="1" fill="#E9ECF7" fill-opacity=".18"/>
+              <g fill="none" stroke="#E9ECF7" stroke-opacity=".2" stroke-width="1.2">
+                <circle cx="120" cy="34" r="5"/><path d="M124 38 129 43"/>
+              </g>
+              <g fill="#E9ECF7" fill-opacity=".2">
+                <rect x="112" y="356" width="60" height="2"/><rect x="184" y="356" width="60" height="2"/>
+                <rect x="256" y="356" width="60" height="2"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="work__body">
+            <h3 class="work__name">Полка</h3>
+            <p class="work__text">
+              Сервис для небольшой сети магазинов: остатки, заказы и приёмка в
+              одном кабинете. Интерфейс рассчитан на продавца, который открывает
+              его на три минуты в день.
+            </p>
+            <p class="work__meta"><span>Web</span><span>2024</span></p>
+          </div>
+        </article>
+
+        <article class="work work--4">
+          <figure class="work__art">
+            <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <g stroke="#E9ECF7" stroke-opacity=".18" stroke-width="1">
+                <path d="M76 84h420M76 316h420"/>
+                <path d="M76 78v12M496 78v12M76 310v12M496 310v12"/>
+              </g>
+              <text x="96" y="288" font-family="Unbounded, sans-serif" font-weight="300" font-size="196"
+                    fill="none" stroke="#E9ECF7" stroke-opacity=".5" stroke-width="1.4">Аа</text>
+              <g stroke="#E9ECF7" stroke-opacity=".22" stroke-width="1">
+                <path d="M544 78v12M544 152v12M544 226v12M544 300v12"/>
+                <path d="M544 84h16M544 158h16M544 232h16M544 306h16"/>
+              </g>
+              <g>
+                <rect x="546" y="96" width="56" height="56" fill="#39C6FF"/>
+                <rect x="546" y="160" width="56" height="56" fill="#7B5CFF"/>
+                <rect x="546" y="224" width="56" height="56" fill="#EA46F5"/>
+              </g>
+              <circle cx="574" cy="316" r="4" fill="#E9ECF7" fill-opacity=".45"/>
+            </svg>
+          </figure>
+          <div class="work__body">
+            <h3 class="work__name">Тихий дом</h3>
+            <p class="work__text">
+              Дизайн-система и айдентика для сети умных устройств: 60 компонентов,
+              библиотека иконок и правила, по которым новый экран собирается за
+              час, а не за неделю.
+            </p>
+            <p class="work__meta"><span>Design</span><span>2024</span></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── контакты ──────────────────────────────────────────── -->
+  <section class="contact" id="contacts" aria-labelledby="contact-title">
+    <div class="shell contact__grid">
+      <div class="contact__lead">
+        <h2 class="h2" id="contact-title">Расскажите, что нужно сделать</h2>
+        <p class="contact__text">
+          Ответим в течение рабочего дня, зададим пару вопросов и назовём срок
+          первого этапа. Если задача не наша — скажем прямо и подскажем, к кому
+          идти.
+        </p>
+        <a class="contact__mail" href="mailto:hello@zburgan.ru">hello@zburgan.ru</a>
+        <p class="contact__aside">
+          Телеграм: <a href="https://t.me/zburgan" target="_blank" rel="noopener">@zburgan</a>
+        </p>
+      </div>
+
+      <form class="form" id="brief" novalidate>
+        <div class="field">
+          <label for="f-name">Как к вам обращаться</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-contact">Почта или телеграм для ответа</label>
+          <input id="f-contact" name="contact" type="text" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="f-task">Задача</label>
+          <textarea id="f-task" name="task" rows="4" placeholder="Например: нужен ассистент по внутренней базе знаний"></textarea>
+        </div>
+        <button class="btn btn--solid form__submit" type="submit">Отправить</button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+        <p class="form__hint">
+          Дальше откроется почтовый клиент с готовым письмом — ничего не уходит,
+          пока вы не отправите его сами. Если клиент не открылся, напишите на
+          <a href="mailto:hello@zburgan.ru">hello@zburgan.ru</a>.
+        </p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__inner">
+    <a class="foot__brand" href="#main" aria-label="zBurGan, на главную">
+      <img class="foot__mark" src="assets/logo-lockup.png" alt="zBurGan" width="644" height="120" loading="lazy">
+    </a>
+    <p class="foot__copy">© 2026 zBurGan. Студия цифровых продуктов.</p>
+    <nav class="foot__nav" aria-label="Меню в подвале">
+      <a href="#main">главная</a>
+      <a href="#works">наши работы</a>
+      <a href="#contacts">контакты</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

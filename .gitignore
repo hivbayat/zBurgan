@@ -1,0 +1,12 @@
+# служебное и сгенерированное
+.edge-profile/
+node_modules/
+.npm-cache/
+.tools/
+shots/
+*.log
+
+# системное
+Thumbs.db
+desktop.ini
+.DS_Store
